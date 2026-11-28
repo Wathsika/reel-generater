@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T13:56:40+00:00",
+  "generated": "2026-11-28T15:45:52+00:00",
   "jobs": {
     "runs": [
       {
@@ -4037,9 +4037,33 @@
         "items": 0,
         "error": null,
         "meta": {}
+      },
+      {
+        "id": "dashboard-1795874200-36b82a",
+        "stage": "dashboard",
+        "status": "ok",
+        "started": "2026-11-28T13:56:40+00:00",
+        "started_ts": 1795874200.48419,
+        "ended": "2026-11-28T13:56:40+00:00",
+        "duration_s": 0.0,
+        "items": 1,
+        "error": null,
+        "meta": {}
+      },
+      {
+        "id": "analytics-1795880752-8e153e",
+        "stage": "analytics",
+        "status": "ok",
+        "started": "2026-11-28T15:45:52+00:00",
+        "started_ts": 1795880752.0145953,
+        "ended": "2026-11-28T15:45:52+00:00",
+        "duration_s": 0.0,
+        "items": 0,
+        "error": null,
+        "meta": {}
       }
     ],
-    "updated": "2026-11-28T13:56:40+00:00"
+    "updated": "2026-11-28T15:45:52+00:00"
   },
   "queue": {
     "date": "2026-11-28",
@@ -4082,7 +4106,7 @@
         "clips": 0
       }
     },
-    "updated": "2026-11-28T13:56:39+00:00"
+    "updated": "2026-11-28T15:45:52+00:00"
   },
   "log": {
     "entries": [
@@ -4317,6 +4341,27 @@
         "sources": 0,
         "state_files": 0,
         "remote": 0
+      },
+      {
+        "t": "2026-11-28T13:56:40+00:00",
+        "level": "info",
+        "stage": "dashboard",
+        "message": "completed (1 items)",
+        "job_id": "dashboard-1795874200-36b82a"
+      },
+      {
+        "t": "2026-11-28T13:56:40+00:00",
+        "level": "warn",
+        "stage": "discover",
+        "message": "giving up on a video that keeps failing",
+        "url": "https://www.twitch.tv/videos/2933247628"
+      },
+      {
+        "t": "2026-11-28T15:45:52+00:00",
+        "level": "info",
+        "stage": "analytics",
+        "message": "completed (0 items)",
+        "job_id": "analytics-1795880752-8e153e"
       }
     ]
   },
@@ -4343,8 +4388,8 @@
     "storage_backend": {
       "backend": "Nextcloud",
       "bucket": "Clips",
-      "configured": true,
-      "public": true,
+      "configured": false,
+      "public": false,
       "folder": "Clips"
     },
     "campaigns": [
