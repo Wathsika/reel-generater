@@ -1,0 +1,18 @@
+{
+  "entries": [
+    {
+      "t": "2026-11-29T07:51:47+00:00",
+      "level": "info",
+      "stage": "analytics",
+      "message": "completed (0 items)",
+      "job_id": "analytics-1795938707-db0921"
+    },
+    {
+      "t": "2026-11-29T07:51:47+00:00",
+      "level": "info",
+      "stage": "dashboard",
+      "message": "completed (1 items)",
+      "job_id": "dashboard-1795938707-e830e3"
+    }
+  ]
+}
