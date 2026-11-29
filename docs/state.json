@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T20:48:50+00:00",
+  "generated": "2026-11-29T22:58:58+00:00",
   "jobs": {
     "runs": [
       {
@@ -4399,19 +4399,152 @@
         "items": 0,
         "error": null,
         "meta": {}
+      },
+      {
+        "id": "dashboard-1795985330-a33de0",
+        "stage": "dashboard",
+        "status": "ok",
+        "started": "2026-11-29T20:48:50+00:00",
+        "started_ts": 1795985330.6706605,
+        "ended": "2026-11-29T20:48:50+00:00",
+        "duration_s": 0.0,
+        "items": 1,
+        "error": null,
+        "meta": {}
+      },
+      {
+        "id": "discover-1795993128-405a6d",
+        "stage": "discover",
+        "status": "ok",
+        "started": "2026-11-29T22:58:48+00:00",
+        "started_ts": 1795993128.59459,
+        "ended": "2026-11-29T22:58:48+00:00",
+        "duration_s": 0.0,
+        "items": 0,
+        "error": null,
+        "meta": {
+          "note": "waiting list empty"
+        }
+      },
+      {
+        "id": "transcribe-1795993128-4eef2f",
+        "stage": "transcribe",
+        "status": "ok",
+        "started": "2026-11-29T22:58:48+00:00",
+        "started_ts": 1795993128.6865764,
+        "ended": "2026-11-29T22:58:48+00:00",
+        "duration_s": 0.0,
+        "items": 0,
+        "error": null,
+        "meta": {
+          "failed": 0
+        }
+      },
+      {
+        "id": "select-1795993128-892105",
+        "stage": "select",
+        "status": "ok",
+        "started": "2026-11-29T22:58:48+00:00",
+        "started_ts": 1795993128.7509086,
+        "ended": "2026-11-29T22:58:48+00:00",
+        "duration_s": 0.0,
+        "items": 0,
+        "error": null,
+        "meta": {}
+      },
+      {
+        "id": "render-1795993128-a7abd4",
+        "stage": "render",
+        "status": "ok",
+        "started": "2026-11-29T22:58:48+00:00",
+        "started_ts": 1795993128.822088,
+        "ended": "2026-11-29T22:58:48+00:00",
+        "duration_s": 0.0,
+        "items": 0,
+        "error": null,
+        "meta": {
+          "failed": 0
+        }
+      },
+      {
+        "id": "qa-1795993128-000aaf",
+        "stage": "qa",
+        "status": "ok",
+        "started": "2026-11-29T22:58:48+00:00",
+        "started_ts": 1795993128.8860111,
+        "ended": "2026-11-29T22:58:48+00:00",
+        "duration_s": 0.0,
+        "items": 0,
+        "error": null,
+        "meta": {
+          "failed": 0
+        }
+      },
+      {
+        "id": "upload-1795993128-0b40ff",
+        "stage": "upload",
+        "status": "ok",
+        "started": "2026-11-29T22:58:48+00:00",
+        "started_ts": 1795993128.9497411,
+        "ended": "2026-11-29T22:58:56+00:00",
+        "duration_s": 7.8,
+        "items": 0,
+        "error": null,
+        "meta": {
+          "failed": 0,
+          "repaired": 0
+        }
+      },
+      {
+        "id": "publish-1795993136-20e48d",
+        "stage": "publish",
+        "status": "ok",
+        "started": "2026-11-29T22:58:56+00:00",
+        "started_ts": 1795993136.8224761,
+        "ended": "2026-11-29T22:58:56+00:00",
+        "duration_s": 0.0,
+        "items": 0,
+        "error": null,
+        "meta": {
+          "note": "no platform credentials"
+        }
+      },
+      {
+        "id": "analytics-1795993136-22b063",
+        "stage": "analytics",
+        "status": "ok",
+        "started": "2026-11-29T22:58:56+00:00",
+        "started_ts": 1795993136.904219,
+        "ended": "2026-11-29T22:58:56+00:00",
+        "duration_s": 0.0,
+        "items": 0,
+        "error": null,
+        "meta": {}
+      },
+      {
+        "id": "cleanup-1795993136-6d43c2",
+        "stage": "cleanup",
+        "status": "ok",
+        "started": "2026-11-29T22:58:56+00:00",
+        "started_ts": 1795993136.9780195,
+        "ended": "2026-11-29T22:58:58+00:00",
+        "duration_s": 1.1,
+        "items": 0,
+        "error": null,
+        "meta": {}
       }
     ],
-    "updated": "2026-11-29T20:48:50+00:00"
+    "updated": "2026-11-29T22:58:58+00:00"
   },
   "queue": {
     "date": "2026-11-29",
     "clips": [],
-    "updated": "2026-11-29T13:59:15+00:00"
+    "updated": "2026-11-29T22:58:56+00:00"
   },
   "rendered": {
     "date": "2026-11-29",
     "clips": [],
-    "updated": "2026-11-29T13:59:15+00:00"
+    "updated": "2026-11-29T22:58:56+00:00"
   },
   "posted": {
     "posts": []
@@ -4448,7 +4581,7 @@
         "clips": 0
       }
     },
-    "updated": "2026-11-29T20:48:50+00:00"
+    "updated": "2026-11-29T22:58:56+00:00"
   },
   "log": {
     "entries": [
@@ -4588,6 +4721,115 @@
         "stage": "analytics",
         "message": "completed (0 items)",
         "job_id": "analytics-1795985330-88fc83"
+      },
+      {
+        "t": "2026-11-29T20:48:50+00:00",
+        "level": "info",
+        "stage": "dashboard",
+        "message": "completed (1 items)",
+        "job_id": "dashboard-1795985330-a33de0"
+      },
+      {
+        "t": "2026-11-29T22:58:48+00:00",
+        "level": "info",
+        "stage": "discover",
+        "message": "completed (0 items)",
+        "job_id": "discover-1795993128-405a6d"
+      },
+      {
+        "t": "2026-11-29T22:58:48+00:00",
+        "level": "info",
+        "stage": "discover",
+        "message": "nothing waiting - paste a link or add one to campaigns.yaml"
+      },
+      {
+        "t": "2026-11-29T22:58:48+00:00",
+        "level": "info",
+        "stage": "transcribe",
+        "message": "completed (0 items)",
+        "job_id": "transcribe-1795993128-4eef2f"
+      },
+      {
+        "t": "2026-11-29T22:58:48+00:00",
+        "level": "info",
+        "stage": "select",
+        "message": "completed (0 items)",
+        "job_id": "select-1795993128-892105"
+      },
+      {
+        "t": "2026-11-29T22:58:48+00:00",
+        "level": "info",
+        "stage": "render",
+        "message": "completed (0 items)",
+        "job_id": "render-1795993128-a7abd4"
+      },
+      {
+        "t": "2026-11-29T22:58:48+00:00",
+        "level": "info",
+        "stage": "qa",
+        "message": "completed (0 items)",
+        "job_id": "qa-1795993128-000aaf"
+      },
+      {
+        "t": "2026-11-29T22:58:56+00:00",
+        "level": "info",
+        "stage": "upload",
+        "message": "completed (0 items)",
+        "job_id": "upload-1795993128-0b40ff"
+      },
+      {
+        "t": "2026-11-29T22:58:56+00:00",
+        "level": "warn",
+        "stage": "publish",
+        "message": "instagram is enabled but has neither direct credentials nor a Postiz channel - skipped until one is added"
+      },
+      {
+        "t": "2026-11-29T22:58:56+00:00",
+        "level": "warn",
+        "stage": "publish",
+        "message": "facebook is enabled but has neither direct credentials nor a Postiz channel - skipped until one is added"
+      },
+      {
+        "t": "2026-11-29T22:58:56+00:00",
+        "level": "warn",
+        "stage": "publish",
+        "message": "tiktok is enabled but has neither direct credentials nor a Postiz channel - skipped until one is added"
+      },
+      {
+        "t": "2026-11-29T22:58:56+00:00",
+        "level": "info",
+        "stage": "publish",
+        "message": "no platform is connected yet - clips stay in storage, nothing is lost; add the tokens and they will post next run"
+      },
+      {
+        "t": "2026-11-29T22:58:56+00:00",
+        "level": "info",
+        "stage": "publish",
+        "message": "completed (0 items)",
+        "job_id": "publish-1795993136-20e48d"
+      },
+      {
+        "t": "2026-11-29T22:58:56+00:00",
+        "level": "info",
+        "stage": "analytics",
+        "message": "completed (0 items)",
+        "job_id": "analytics-1795993136-22b063"
+      },
+      {
+        "t": "2026-11-29T22:58:58+00:00",
+        "level": "info",
+        "stage": "cleanup",
+        "message": "completed (0 items)",
+        "job_id": "cleanup-1795993136-6d43c2"
+      },
+      {
+        "t": "2026-11-29T22:58:58+00:00",
+        "level": "info",
+        "stage": "cleanup",
+        "message": "freed 0.0 MB across 0 file(s)",
+        "sources": 0,
+        "state_files": 0,
+        "remote": 0
       }
     ]
   },
@@ -4614,8 +4856,8 @@
     "storage_backend": {
       "backend": "Nextcloud",
       "bucket": "Clips",
-      "configured": false,
-      "public": false,
+      "configured": true,
+      "public": true,
       "folder": "Clips"
     },
     "campaigns": [
@@ -4623,7 +4865,7 @@
     ]
   },
   "storage": {
-    "updated": "2026-11-29T13:59:16+00:00",
+    "updated": "2026-11-29T22:58:58+00:00",
     "freed_mb": 0.0,
     "files_deleted": 0,
     "sources_deleted": 0,
