@@ -4989,7 +4989,31 @@
       "items": 1,
       "error": null,
       "meta": {}
+    },
+    {
+      "id": "analytics-1796181720-e19a47",
+      "stage": "analytics",
+      "status": "ok",
+      "started": "2026-12-02T03:22:00+00:00",
+      "started_ts": 1796181720.5159082,
+      "ended": "2026-12-02T03:22:00+00:00",
+      "duration_s": 0.0,
+      "items": 0,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "id": "dashboard-1796181720-7ebb75",
+      "stage": "dashboard",
+      "status": "ok",
+      "started": "2026-12-02T03:22:00+00:00",
+      "started_ts": 1796181720.6216755,
+      "ended": "2026-12-02T03:22:00+00:00",
+      "duration_s": 0.0,
+      "items": 1,
+      "error": null,
+      "meta": {}
     }
   ],
-  "updated": "2026-12-01T23:31:28+00:00"
+  "updated": "2026-12-02T03:22:00+00:00"
 }
