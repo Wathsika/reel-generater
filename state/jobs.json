@@ -5279,7 +5279,31 @@
       "items": 1,
       "error": null,
       "meta": {}
+    },
+    {
+      "id": "analytics-1796284998-f25c57",
+      "stage": "analytics",
+      "status": "ok",
+      "started": "2026-12-03T08:03:18+00:00",
+      "started_ts": 1796284998.2596939,
+      "ended": "2026-12-03T08:03:18+00:00",
+      "duration_s": 0.0,
+      "items": 0,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "id": "dashboard-1796284998-e8b48f",
+      "stage": "dashboard",
+      "status": "ok",
+      "started": "2026-12-03T08:03:18+00:00",
+      "started_ts": 1796284998.3494487,
+      "ended": "2026-12-03T08:03:18+00:00",
+      "duration_s": 0.0,
+      "items": 1,
+      "error": null,
+      "meta": {}
     }
   ],
-  "updated": "2026-12-03T04:41:25+00:00"
+  "updated": "2026-12-03T08:03:18+00:00"
 }
