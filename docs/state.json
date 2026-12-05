@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T14:03:27+00:00",
+  "generated": "2026-12-05T20:48:36+00:00",
   "jobs": {
     "runs": [
       {
@@ -5897,9 +5897,33 @@
         "items": 0,
         "error": null,
         "meta": {}
+      },
+      {
+        "id": "dashboard-1796479407-2261fc",
+        "stage": "dashboard",
+        "status": "ok",
+        "started": "2026-12-05T14:03:27+00:00",
+        "started_ts": 1796479407.8771167,
+        "ended": "2026-12-05T14:03:27+00:00",
+        "duration_s": 0.0,
+        "items": 1,
+        "error": null,
+        "meta": {}
+      },
+      {
+        "id": "analytics-1796503716-8ddc2b",
+        "stage": "analytics",
+        "status": "ok",
+        "started": "2026-12-05T20:48:36+00:00",
+        "started_ts": 1796503716.6265461,
+        "ended": "2026-12-05T20:48:36+00:00",
+        "duration_s": 0.0,
+        "items": 0,
+        "error": null,
+        "meta": {}
       }
     ],
-    "updated": "2026-12-05T14:03:27+00:00"
+    "updated": "2026-12-05T20:48:36+00:00"
   },
   "queue": {
     "date": "2026-12-05",
@@ -5970,7 +5994,7 @@
         "clips": 0
       }
     },
-    "updated": "2026-12-05T14:03:26+00:00"
+    "updated": "2026-12-05T20:48:36+00:00"
   },
   "log": {
     "entries": [
@@ -6089,6 +6113,20 @@
         "sources": 0,
         "state_files": 0,
         "remote": 0
+      },
+      {
+        "t": "2026-12-05T14:03:27+00:00",
+        "level": "info",
+        "stage": "dashboard",
+        "message": "completed (1 items)",
+        "job_id": "dashboard-1796479407-2261fc"
+      },
+      {
+        "t": "2026-12-05T20:48:36+00:00",
+        "level": "info",
+        "stage": "analytics",
+        "message": "completed (0 items)",
+        "job_id": "analytics-1796503716-8ddc2b"
       }
     ]
   },
@@ -6115,8 +6153,8 @@
     "storage_backend": {
       "backend": "Nextcloud",
       "bucket": "Clips",
-      "configured": true,
-      "public": true,
+      "configured": false,
+      "public": false,
       "folder": "Clips"
     },
     "campaigns": [
