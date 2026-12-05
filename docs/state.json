@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T23:38:52+00:00",
+  "generated": "2026-12-05T08:15:48+00:00",
   "jobs": {
     "runs": [
       {
@@ -5740,19 +5740,41 @@
         "items": 0,
         "error": null,
         "meta": {}
+      },
+      {
+        "id": "dashboard-1796427532-216ae8",
+        "stage": "dashboard",
+        "status": "ok",
+        "started": "2026-12-04T23:38:52+00:00",
+        "started_ts": 1796427532.437299,
+        "ended": "2026-12-04T23:38:52+00:00",
+        "duration_s": 0.0,
+        "items": 1,
+        "error": null,
+        "meta": {}
+      },
+      {
+        "id": "analytics-1796458548-764bd7",
+        "stage": "analytics",
+        "status": "ok",
+        "started": "2026-12-05T08:15:48+00:00",
+        "started_ts": 1796458548.5782502,
+        "ended": "2026-12-05T08:15:48+00:00",
+        "duration_s": 0.0,
+        "items": 0,
+        "error": null,
+        "meta": {}
       }
     ],
-    "updated": "2026-12-04T23:38:52+00:00"
+    "updated": "2026-12-05T08:15:48+00:00"
   },
   "queue": {
-    "date": "2026-12-04",
-    "clips": [],
-    "updated": "2026-12-04T23:38:49+00:00"
+    "date": "2026-12-05",
+    "clips": []
   },
   "rendered": {
-    "date": "2026-12-04",
-    "clips": [],
-    "updated": "2026-12-04T23:38:49+00:00"
+    "date": "2026-12-05",
+    "clips": []
   },
   "posted": {
     "posts": []
@@ -5807,250 +5829,22 @@
       "2026-12-04": {
         "views": 0,
         "clips": 0
+      },
+      "2026-12-05": {
+        "views": 0,
+        "clips": 0
       }
     },
-    "updated": "2026-12-04T23:38:49+00:00"
+    "updated": "2026-12-05T08:15:48+00:00"
   },
   "log": {
     "entries": [
       {
-        "t": "2026-12-04T05:45:46+00:00",
-        "level": "info",
-        "stage": "discover",
-        "message": "completed (0 items)",
-        "job_id": "discover-1796363146-090a0b"
-      },
-      {
-        "t": "2026-12-04T05:45:46+00:00",
-        "level": "info",
-        "stage": "discover",
-        "message": "nothing waiting - paste a link or add one to campaigns.yaml"
-      },
-      {
-        "t": "2026-12-04T05:45:46+00:00",
-        "level": "info",
-        "stage": "transcribe",
-        "message": "completed (0 items)",
-        "job_id": "transcribe-1796363146-28cf67"
-      },
-      {
-        "t": "2026-12-04T05:45:46+00:00",
-        "level": "info",
-        "stage": "select",
-        "message": "completed (0 items)",
-        "job_id": "select-1796363146-99bb41"
-      },
-      {
-        "t": "2026-12-04T05:45:47+00:00",
-        "level": "info",
-        "stage": "render",
-        "message": "completed (0 items)",
-        "job_id": "render-1796363147-122884"
-      },
-      {
-        "t": "2026-12-04T05:45:47+00:00",
-        "level": "info",
-        "stage": "qa",
-        "message": "completed (0 items)",
-        "job_id": "qa-1796363147-5174f4"
-      },
-      {
-        "t": "2026-12-04T05:45:47+00:00",
-        "level": "info",
-        "stage": "upload",
-        "message": "completed (0 items)",
-        "job_id": "upload-1796363147-a4f9b6"
-      },
-      {
-        "t": "2026-12-04T05:45:47+00:00",
-        "level": "warn",
-        "stage": "publish",
-        "message": "instagram is enabled but has neither direct credentials nor a Postiz channel - skipped until one is added"
-      },
-      {
-        "t": "2026-12-04T05:45:47+00:00",
-        "level": "warn",
-        "stage": "publish",
-        "message": "facebook is enabled but has neither direct credentials nor a Postiz channel - skipped until one is added"
-      },
-      {
-        "t": "2026-12-04T05:45:47+00:00",
-        "level": "warn",
-        "stage": "publish",
-        "message": "tiktok is enabled but has neither direct credentials nor a Postiz channel - skipped until one is added"
-      },
-      {
-        "t": "2026-12-04T05:45:47+00:00",
-        "level": "info",
-        "stage": "publish",
-        "message": "no platform is connected yet - clips stay in storage, nothing is lost; add the tokens and they will post next run"
-      },
-      {
-        "t": "2026-12-04T05:45:47+00:00",
-        "level": "info",
-        "stage": "publish",
-        "message": "completed (0 items)",
-        "job_id": "publish-1796363147-6e000b"
-      },
-      {
-        "t": "2026-12-04T05:45:47+00:00",
+        "t": "2026-12-05T08:15:48+00:00",
         "level": "info",
         "stage": "analytics",
         "message": "completed (0 items)",
-        "job_id": "analytics-1796363147-91b35c"
-      },
-      {
-        "t": "2026-12-04T05:45:48+00:00",
-        "level": "info",
-        "stage": "cleanup",
-        "message": "completed (0 items)",
-        "job_id": "cleanup-1796363147-d578de"
-      },
-      {
-        "t": "2026-12-04T05:45:48+00:00",
-        "level": "info",
-        "stage": "cleanup",
-        "message": "freed 0.0 MB across 0 file(s)",
-        "sources": 0,
-        "state_files": 0,
-        "remote": 0
-      },
-      {
-        "t": "2026-12-04T05:45:48+00:00",
-        "level": "info",
-        "stage": "dashboard",
-        "message": "completed (1 items)",
-        "job_id": "dashboard-1796363148-ac991b"
-      },
-      {
-        "t": "2026-12-04T08:06:42+00:00",
-        "level": "info",
-        "stage": "analytics",
-        "message": "completed (0 items)",
-        "job_id": "analytics-1796371602-e91d48"
-      },
-      {
-        "t": "2026-12-04T08:06:42+00:00",
-        "level": "info",
-        "stage": "dashboard",
-        "message": "completed (1 items)",
-        "job_id": "dashboard-1796371602-5b2c9c"
-      },
-      {
-        "t": "2026-12-04T21:06:30+00:00",
-        "level": "info",
-        "stage": "analytics",
-        "message": "completed (0 items)",
-        "job_id": "analytics-1796418390-41d86d"
-      },
-      {
-        "t": "2026-12-04T21:06:30+00:00",
-        "level": "info",
-        "stage": "dashboard",
-        "message": "completed (1 items)",
-        "job_id": "dashboard-1796418390-4ecedf"
-      },
-      {
-        "t": "2026-12-04T23:38:48+00:00",
-        "level": "info",
-        "stage": "discover",
-        "message": "completed (0 items)",
-        "job_id": "discover-1796427528-1628ca"
-      },
-      {
-        "t": "2026-12-04T23:38:48+00:00",
-        "level": "info",
-        "stage": "discover",
-        "message": "nothing waiting - paste a link or add one to campaigns.yaml"
-      },
-      {
-        "t": "2026-12-04T23:38:48+00:00",
-        "level": "info",
-        "stage": "transcribe",
-        "message": "completed (0 items)",
-        "job_id": "transcribe-1796427528-7aa645"
-      },
-      {
-        "t": "2026-12-04T23:38:48+00:00",
-        "level": "info",
-        "stage": "select",
-        "message": "completed (0 items)",
-        "job_id": "select-1796427528-229b2e"
-      },
-      {
-        "t": "2026-12-04T23:38:49+00:00",
-        "level": "info",
-        "stage": "render",
-        "message": "completed (0 items)",
-        "job_id": "render-1796427529-8be840"
-      },
-      {
-        "t": "2026-12-04T23:38:49+00:00",
-        "level": "info",
-        "stage": "qa",
-        "message": "completed (0 items)",
-        "job_id": "qa-1796427529-4f4759"
-      },
-      {
-        "t": "2026-12-04T23:38:49+00:00",
-        "level": "info",
-        "stage": "upload",
-        "message": "completed (0 items)",
-        "job_id": "upload-1796427529-0e114d"
-      },
-      {
-        "t": "2026-12-04T23:38:49+00:00",
-        "level": "warn",
-        "stage": "publish",
-        "message": "instagram is enabled but has neither direct credentials nor a Postiz channel - skipped until one is added"
-      },
-      {
-        "t": "2026-12-04T23:38:49+00:00",
-        "level": "warn",
-        "stage": "publish",
-        "message": "facebook is enabled but has neither direct credentials nor a Postiz channel - skipped until one is added"
-      },
-      {
-        "t": "2026-12-04T23:38:49+00:00",
-        "level": "warn",
-        "stage": "publish",
-        "message": "tiktok is enabled but has neither direct credentials nor a Postiz channel - skipped until one is added"
-      },
-      {
-        "t": "2026-12-04T23:38:49+00:00",
-        "level": "info",
-        "stage": "publish",
-        "message": "no platform is connected yet - clips stay in storage, nothing is lost; add the tokens and they will post next run"
-      },
-      {
-        "t": "2026-12-04T23:38:49+00:00",
-        "level": "info",
-        "stage": "publish",
-        "message": "completed (0 items)",
-        "job_id": "publish-1796427529-14b2f6"
-      },
-      {
-        "t": "2026-12-04T23:38:49+00:00",
-        "level": "info",
-        "stage": "analytics",
-        "message": "completed (0 items)",
-        "job_id": "analytics-1796427529-a05d08"
-      },
-      {
-        "t": "2026-12-04T23:38:52+00:00",
-        "level": "info",
-        "stage": "cleanup",
-        "message": "completed (0 items)",
-        "job_id": "cleanup-1796427529-cc67a3"
-      },
-      {
-        "t": "2026-12-04T23:38:52+00:00",
-        "level": "info",
-        "stage": "cleanup",
-        "message": "freed 0.0 MB across 0 file(s)",
-        "sources": 0,
-        "state_files": 0,
-        "remote": 0
+        "job_id": "analytics-1796458548-764bd7"
       }
     ]
   },
@@ -6077,8 +5871,8 @@
     "storage_backend": {
       "backend": "Nextcloud",
       "bucket": "Clips",
-      "configured": true,
-      "public": true,
+      "configured": false,
+      "public": false,
       "folder": "Clips"
     },
     "campaigns": [
