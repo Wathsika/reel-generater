@@ -6221,7 +6221,31 @@
       "items": 1,
       "error": null,
       "meta": {}
+    },
+    {
+      "id": "analytics-1796590194-1ab431",
+      "stage": "analytics",
+      "status": "ok",
+      "started": "2026-12-06T20:49:54+00:00",
+      "started_ts": 1796590194.511622,
+      "ended": "2026-12-06T20:49:54+00:00",
+      "duration_s": 0.0,
+      "items": 0,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "id": "dashboard-1796590194-a2ee22",
+      "stage": "dashboard",
+      "status": "ok",
+      "started": "2026-12-06T20:49:54+00:00",
+      "started_ts": 1796590194.5835438,
+      "ended": "2026-12-06T20:49:54+00:00",
+      "duration_s": 0.0,
+      "items": 1,
+      "error": null,
+      "meta": {}
     }
   ],
-  "updated": "2026-12-06T14:13:38+00:00"
+  "updated": "2026-12-06T20:49:54+00:00"
 }
