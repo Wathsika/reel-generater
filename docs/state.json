@@ -1,33 +1,7 @@
 {
-  "generated": "2026-12-17T20:55:04+00:00",
+  "generated": "2026-12-17T22:23:30+00:00",
   "jobs": {
     "runs": [
-      {
-        "id": "dashboard-1795627850-7300a1",
-        "stage": "dashboard",
-        "status": "ok",
-        "started": "2026-11-25T17:30:50+00:00",
-        "started_ts": 1795627850.7940676,
-        "ended": "2026-11-25T17:30:50+00:00",
-        "duration_s": 0.0,
-        "items": 1,
-        "error": null,
-        "meta": {}
-      },
-      {
-        "id": "discover-1795654190-7fe514",
-        "stage": "discover",
-        "status": "ok",
-        "started": "2026-11-26T00:49:50+00:00",
-        "started_ts": 1795654190.872629,
-        "ended": "2026-11-26T00:49:50+00:00",
-        "duration_s": 0.0,
-        "items": 0,
-        "error": null,
-        "meta": {
-          "note": "waiting list empty"
-        }
-      },
       {
         "id": "transcribe-1795654190-8a35d0",
         "stage": "transcribe",
@@ -6560,9 +6534,33 @@
         "items": 0,
         "error": null,
         "meta": {}
+      },
+      {
+        "id": "dashboard-1797540904-f91d84",
+        "stage": "dashboard",
+        "status": "ok",
+        "started": "2026-12-17T20:55:04+00:00",
+        "started_ts": 1797540904.3450048,
+        "ended": "2026-12-17T20:55:04+00:00",
+        "duration_s": 0.0,
+        "items": 1,
+        "error": null,
+        "meta": {}
+      },
+      {
+        "id": "analytics-1797546210-ac9845",
+        "stage": "analytics",
+        "status": "ok",
+        "started": "2026-12-17T22:23:30+00:00",
+        "started_ts": 1797546210.5030642,
+        "ended": "2026-12-17T22:23:30+00:00",
+        "duration_s": 0.0,
+        "items": 0,
+        "error": null,
+        "meta": {}
       }
     ],
-    "updated": "2026-12-17T20:55:04+00:00"
+    "updated": "2026-12-17T22:23:30+00:00"
   },
   "queue": {
     "date": "2026-12-17",
@@ -6681,7 +6679,7 @@
         "clips": 0
       }
     },
-    "updated": "2026-12-17T20:55:02+00:00"
+    "updated": "2026-12-17T22:23:30+00:00"
   },
   "log": {
     "entries": [
@@ -6930,6 +6928,20 @@
         "sources": 0,
         "state_files": 0,
         "remote": 0
+      },
+      {
+        "t": "2026-12-17T20:55:04+00:00",
+        "level": "info",
+        "stage": "dashboard",
+        "message": "completed (1 items)",
+        "job_id": "dashboard-1797540904-f91d84"
+      },
+      {
+        "t": "2026-12-17T22:23:30+00:00",
+        "level": "info",
+        "stage": "analytics",
+        "message": "completed (0 items)",
+        "job_id": "analytics-1797546210-ac9845"
       }
     ]
   },
@@ -6956,8 +6968,8 @@
     "storage_backend": {
       "backend": "Nextcloud",
       "bucket": "Clips",
-      "configured": true,
-      "public": true,
+      "configured": false,
+      "public": false,
       "folder": "Clips"
     },
     "campaigns": [
