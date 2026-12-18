@@ -1,137 +1,6 @@
 {
   "runs": [
     {
-      "id": "qa-1795704409-862367",
-      "stage": "qa",
-      "status": "ok",
-      "started": "2026-11-26T14:46:49+00:00",
-      "started_ts": 1795704409.5636764,
-      "ended": "2026-11-26T14:46:49+00:00",
-      "duration_s": 0.0,
-      "items": 0,
-      "error": null,
-      "meta": {
-        "failed": 0
-      }
-    },
-    {
-      "id": "upload-1795704409-281ba9",
-      "stage": "upload",
-      "status": "ok",
-      "started": "2026-11-26T14:46:49+00:00",
-      "started_ts": 1795704409.626515,
-      "ended": "2026-11-26T14:46:54+00:00",
-      "duration_s": 4.8,
-      "items": 0,
-      "error": null,
-      "meta": {
-        "failed": 0,
-        "repaired": 0
-      }
-    },
-    {
-      "id": "publish-1795704414-26fdd7",
-      "stage": "publish",
-      "status": "ok",
-      "started": "2026-11-26T14:46:54+00:00",
-      "started_ts": 1795704414.547905,
-      "ended": "2026-11-26T14:46:54+00:00",
-      "duration_s": 0.0,
-      "items": 0,
-      "error": null,
-      "meta": {
-        "note": "no platform credentials"
-      }
-    },
-    {
-      "id": "analytics-1795704414-d68a27",
-      "stage": "analytics",
-      "status": "ok",
-      "started": "2026-11-26T14:46:54+00:00",
-      "started_ts": 1795704414.6248913,
-      "ended": "2026-11-26T14:46:54+00:00",
-      "duration_s": 0.0,
-      "items": 0,
-      "error": null,
-      "meta": {}
-    },
-    {
-      "id": "cleanup-1795704414-fc3b58",
-      "stage": "cleanup",
-      "status": "ok",
-      "started": "2026-11-26T14:46:54+00:00",
-      "started_ts": 1795704414.7064095,
-      "ended": "2026-11-26T14:46:56+00:00",
-      "duration_s": 1.4,
-      "items": 0,
-      "error": null,
-      "meta": {}
-    },
-    {
-      "id": "dashboard-1795704416-df8cac",
-      "stage": "dashboard",
-      "status": "ok",
-      "started": "2026-11-26T14:46:56+00:00",
-      "started_ts": 1795704416.2696528,
-      "ended": "2026-11-26T14:46:56+00:00",
-      "duration_s": 0.0,
-      "items": 1,
-      "error": null,
-      "meta": {}
-    },
-    {
-      "id": "analytics-1795713230-a1133a",
-      "stage": "analytics",
-      "status": "ok",
-      "started": "2026-11-26T17:13:50+00:00",
-      "started_ts": 1795713230.369506,
-      "ended": "2026-11-26T17:13:50+00:00",
-      "duration_s": 0.0,
-      "items": 0,
-      "error": null,
-      "meta": {}
-    },
-    {
-      "id": "dashboard-1795713230-a7f946",
-      "stage": "dashboard",
-      "status": "ok",
-      "started": "2026-11-26T17:13:50+00:00",
-      "started_ts": 1795713230.4482083,
-      "ended": "2026-11-26T17:13:50+00:00",
-      "duration_s": 0.0,
-      "items": 1,
-      "error": null,
-      "meta": {}
-    },
-    {
-      "id": "discover-1795740998-945033",
-      "stage": "discover",
-      "status": "ok",
-      "started": "2026-11-27T00:56:38+00:00",
-      "started_ts": 1795740998.7437658,
-      "ended": "2026-11-27T00:56:38+00:00",
-      "duration_s": 0.0,
-      "items": 0,
-      "error": null,
-      "meta": {
-        "note": "waiting list empty"
-      }
-    },
-    {
-      "id": "transcribe-1795740998-aadab5",
-      "stage": "transcribe",
-      "status": "ok",
-      "started": "2026-11-27T00:56:38+00:00",
-      "started_ts": 1795740998.8484411,
-      "ended": "2026-11-27T00:56:38+00:00",
-      "duration_s": 0.0,
-      "items": 0,
-      "error": null,
-      "meta": {
-        "failed": 0
-      }
-    },
-    {
       "id": "select-1795740998-eea281",
       "stage": "select",
       "status": "ok",
@@ -6552,7 +6421,140 @@
       "items": 1,
       "error": null,
       "meta": {}
+    },
+    {
+      "id": "discover-1797627361-eed1ae",
+      "stage": "discover",
+      "status": "ok",
+      "started": "2026-12-18T20:56:01+00:00",
+      "started_ts": 1797627361.3253777,
+      "ended": "2026-12-18T20:56:01+00:00",
+      "duration_s": 0.0,
+      "items": 0,
+      "error": null,
+      "meta": {
+        "note": "waiting list empty"
+      }
+    },
+    {
+      "id": "transcribe-1797627361-7d3fa6",
+      "stage": "transcribe",
+      "status": "ok",
+      "started": "2026-12-18T20:56:01+00:00",
+      "started_ts": 1797627361.4067323,
+      "ended": "2026-12-18T20:56:01+00:00",
+      "duration_s": 0.0,
+      "items": 0,
+      "error": null,
+      "meta": {
+        "failed": 0
+      }
+    },
+    {
+      "id": "select-1797627361-58824d",
+      "stage": "select",
+      "status": "ok",
+      "started": "2026-12-18T20:56:01+00:00",
+      "started_ts": 1797627361.475578,
+      "ended": "2026-12-18T20:56:01+00:00",
+      "duration_s": 0.0,
+      "items": 0,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "id": "render-1797627361-caee80",
+      "stage": "render",
+      "status": "ok",
+      "started": "2026-12-18T20:56:01+00:00",
+      "started_ts": 1797627361.5362124,
+      "ended": "2026-12-18T20:56:01+00:00",
+      "duration_s": 0.0,
+      "items": 0,
+      "error": null,
+      "meta": {
+        "failed": 0
+      }
+    },
+    {
+      "id": "qa-1797627361-56da31",
+      "stage": "qa",
+      "status": "ok",
+      "started": "2026-12-18T20:56:01+00:00",
+      "started_ts": 1797627361.5989528,
+      "ended": "2026-12-18T20:56:01+00:00",
+      "duration_s": 0.0,
+      "items": 0,
+      "error": null,
+      "meta": {
+        "failed": 0
+      }
+    },
+    {
+      "id": "upload-1797627361-6c8faa",
+      "stage": "upload",
+      "status": "ok",
+      "started": "2026-12-18T20:56:01+00:00",
+      "started_ts": 1797627361.655843,
+      "ended": "2026-12-18T20:56:01+00:00",
+      "duration_s": 0.0,
+      "items": 0,
+      "error": null,
+      "meta": {
+        "failed": 0,
+        "repaired": 0
+      }
+    },
+    {
+      "id": "publish-1797627361-31281c",
+      "stage": "publish",
+      "status": "ok",
+      "started": "2026-12-18T20:56:01+00:00",
+      "started_ts": 1797627361.7248666,
+      "ended": "2026-12-18T20:56:01+00:00",
+      "duration_s": 0.0,
+      "items": 0,
+      "error": null,
+      "meta": {
+        "note": "no platform credentials"
+      }
+    },
+    {
+      "id": "analytics-1797627361-d6f2e7",
+      "stage": "analytics",
+      "status": "ok",
+      "started": "2026-12-18T20:56:01+00:00",
+      "started_ts": 1797627361.7914762,
+      "ended": "2026-12-18T20:56:01+00:00",
+      "duration_s": 0.0,
+      "items": 0,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "id": "cleanup-1797627361-4b71ac",
+      "stage": "cleanup",
+      "status": "ok",
+      "started": "2026-12-18T20:56:01+00:00",
+      "started_ts": 1797627361.8440666,
+      "ended": "2026-12-18T20:56:03+00:00",
+      "duration_s": 1.4,
+      "items": 0,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "id": "dashboard-1797627363-3625cf",
+      "stage": "dashboard",
+      "status": "ok",
+      "started": "2026-12-18T20:56:03+00:00",
+      "started_ts": 1797627363.29182,
+      "ended": "2026-12-18T20:56:03+00:00",
+      "duration_s": 0.0,
+      "items": 1,
+      "error": null,
+      "meta": {}
     }
   ],
-  "updated": "2026-12-18T13:12:41+00:00"
+  "updated": "2026-12-18T20:56:03+00:00"
 }
