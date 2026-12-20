@@ -122,6 +122,20 @@
       "stage": "dashboard",
       "message": "completed (1 items)",
       "job_id": "dashboard-1797763066-f693e3"
+    },
+    {
+      "t": "2026-12-20T12:45:40+00:00",
+      "level": "info",
+      "stage": "analytics",
+      "message": "completed (0 items)",
+      "job_id": "analytics-1797770740-769bf9"
+    },
+    {
+      "t": "2026-12-20T12:45:40+00:00",
+      "level": "info",
+      "stage": "dashboard",
+      "message": "completed (1 items)",
+      "job_id": "dashboard-1797770740-f59ea3"
     }
   ]
 }
