@@ -1,33 +1,7 @@
 {
-  "generated": "2026-12-30T23:24:25+00:00",
+  "generated": "2026-12-31T07:05:20+00:00",
   "jobs": {
     "runs": [
-      {
-        "id": "dashboard-1796884383-cd45f8",
-        "stage": "dashboard",
-        "status": "ok",
-        "started": "2026-12-10T06:33:03+00:00",
-        "started_ts": 1796884383.324498,
-        "ended": "2026-12-10T06:33:03+00:00",
-        "duration_s": 0.0,
-        "items": 1,
-        "error": null,
-        "meta": {}
-      },
-      {
-        "id": "discover-1796935121-95b4ac",
-        "stage": "discover",
-        "status": "ok",
-        "started": "2026-12-10T20:38:41+00:00",
-        "started_ts": 1796935121.9910526,
-        "ended": "2026-12-10T20:38:42+00:00",
-        "duration_s": 0.0,
-        "items": 0,
-        "error": null,
-        "meta": {
-          "note": "waiting list empty"
-        }
-      },
       {
         "id": "transcribe-1796935122-b7b580",
         "stage": "transcribe",
@@ -6534,19 +6508,41 @@
         "items": 0,
         "error": null,
         "meta": {}
+      },
+      {
+        "id": "dashboard-1798673065-cccb92",
+        "stage": "dashboard",
+        "status": "ok",
+        "started": "2026-12-30T23:24:25+00:00",
+        "started_ts": 1798673065.4725423,
+        "ended": "2026-12-30T23:24:25+00:00",
+        "duration_s": 0.0,
+        "items": 1,
+        "error": null,
+        "meta": {}
+      },
+      {
+        "id": "analytics-1798700720-8f8432",
+        "stage": "analytics",
+        "status": "ok",
+        "started": "2026-12-31T07:05:20+00:00",
+        "started_ts": 1798700720.5838501,
+        "ended": "2026-12-31T07:05:20+00:00",
+        "duration_s": 0.0,
+        "items": 0,
+        "error": null,
+        "meta": {}
       }
     ],
-    "updated": "2026-12-30T23:24:25+00:00"
+    "updated": "2026-12-31T07:05:20+00:00"
   },
   "queue": {
-    "date": "2026-12-30",
-    "clips": [],
-    "updated": "2026-12-30T12:35:53+00:00"
+    "date": "2026-12-31",
+    "clips": []
   },
   "rendered": {
-    "date": "2026-12-30",
-    "clips": [],
-    "updated": "2026-12-30T12:35:53+00:00"
+    "date": "2026-12-31",
+    "clips": []
   },
   "posted": {
     "posts": []
@@ -6705,141 +6701,22 @@
       "2026-12-30": {
         "views": 0,
         "clips": 0
+      },
+      "2026-12-31": {
+        "views": 0,
+        "clips": 0
       }
     },
-    "updated": "2026-12-30T23:24:25+00:00"
+    "updated": "2026-12-31T07:05:20+00:00"
   },
   "log": {
     "entries": [
       {
-        "t": "2026-12-30T07:00:41+00:00",
+        "t": "2026-12-31T07:05:20+00:00",
         "level": "info",
         "stage": "analytics",
         "message": "completed (0 items)",
-        "job_id": "analytics-1798614041-640656"
-      },
-      {
-        "t": "2026-12-30T07:00:42+00:00",
-        "level": "info",
-        "stage": "dashboard",
-        "message": "completed (1 items)",
-        "job_id": "dashboard-1798614042-034827"
-      },
-      {
-        "t": "2026-12-30T12:35:52+00:00",
-        "level": "info",
-        "stage": "discover",
-        "message": "completed (0 items)",
-        "job_id": "discover-1798634152-f37ebd"
-      },
-      {
-        "t": "2026-12-30T12:35:52+00:00",
-        "level": "info",
-        "stage": "discover",
-        "message": "nothing waiting - paste a link or add one to campaigns.yaml"
-      },
-      {
-        "t": "2026-12-30T12:35:52+00:00",
-        "level": "info",
-        "stage": "transcribe",
-        "message": "completed (0 items)",
-        "job_id": "transcribe-1798634152-d86962"
-      },
-      {
-        "t": "2026-12-30T12:35:52+00:00",
-        "level": "info",
-        "stage": "select",
-        "message": "completed (0 items)",
-        "job_id": "select-1798634152-6c1c77"
-      },
-      {
-        "t": "2026-12-30T12:35:52+00:00",
-        "level": "info",
-        "stage": "render",
-        "message": "completed (0 items)",
-        "job_id": "render-1798634152-c6842d"
-      },
-      {
-        "t": "2026-12-30T12:35:52+00:00",
-        "level": "info",
-        "stage": "qa",
-        "message": "completed (0 items)",
-        "job_id": "qa-1798634152-94b113"
-      },
-      {
-        "t": "2026-12-30T12:35:52+00:00",
-        "level": "info",
-        "stage": "upload",
-        "message": "completed (0 items)",
-        "job_id": "upload-1798634152-836c26"
-      },
-      {
-        "t": "2026-12-30T12:35:53+00:00",
-        "level": "warn",
-        "stage": "publish",
-        "message": "instagram is enabled but has neither direct credentials nor a Postiz channel - skipped until one is added"
-      },
-      {
-        "t": "2026-12-30T12:35:53+00:00",
-        "level": "warn",
-        "stage": "publish",
-        "message": "facebook is enabled but has neither direct credentials nor a Postiz channel - skipped until one is added"
-      },
-      {
-        "t": "2026-12-30T12:35:53+00:00",
-        "level": "warn",
-        "stage": "publish",
-        "message": "tiktok is enabled but has neither direct credentials nor a Postiz channel - skipped until one is added"
-      },
-      {
-        "t": "2026-12-30T12:35:53+00:00",
-        "level": "info",
-        "stage": "publish",
-        "message": "no platform is connected yet - clips stay in storage, nothing is lost; add the tokens and they will post next run"
-      },
-      {
-        "t": "2026-12-30T12:35:53+00:00",
-        "level": "info",
-        "stage": "publish",
-        "message": "completed (0 items)",
-        "job_id": "publish-1798634152-cfe03d"
-      },
-      {
-        "t": "2026-12-30T12:35:53+00:00",
-        "level": "info",
-        "stage": "analytics",
-        "message": "completed (0 items)",
-        "job_id": "analytics-1798634153-8efd01"
-      },
-      {
-        "t": "2026-12-30T12:35:54+00:00",
-        "level": "info",
-        "stage": "cleanup",
-        "message": "completed (3 items)",
-        "job_id": "cleanup-1798634153-2133ea"
-      },
-      {
-        "t": "2026-12-30T12:35:54+00:00",
-        "level": "info",
-        "stage": "cleanup",
-        "message": "freed 0.01 MB across 3 file(s)",
-        "sources": 0,
-        "state_files": 3,
-        "remote": 0
-      },
-      {
-        "t": "2026-12-30T12:35:54+00:00",
-        "level": "info",
-        "stage": "dashboard",
-        "message": "completed (1 items)",
-        "job_id": "dashboard-1798634154-1d0cda"
-      },
-      {
-        "t": "2026-12-30T23:24:25+00:00",
-        "level": "info",
-        "stage": "analytics",
-        "message": "completed (0 items)",
-        "job_id": "analytics-1798673065-218856"
+        "job_id": "analytics-1798700720-8f8432"
       }
     ]
   },
