@@ -1,9 +1,9 @@
 {
-  "updated": "2027-01-01T22:31:22+00:00",
+  "updated": "2027-01-02T11:58:50+00:00",
   "freed_mb": 0.0,
-  "files_deleted": 0,
+  "files_deleted": 3,
   "sources_deleted": 0,
-  "state_files_deleted": 0,
+  "state_files_deleted": 3,
   "remote_deleted": 0,
   "remote_days": 7,
   "work_mb": 0.0,
